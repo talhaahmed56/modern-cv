@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+
+</head>
+
+<body>
+    <div class="main"></div>
+    <div><img src="./image/talha.jpeg" id="my-pic" alt="" style="display: none; width: 200px; "></div>
+    <div><button id="pic-button" onclick="myImage()" style="padding: 10px 20px;">Show Image</button></div>
+<h1>
+    introduction
+</h1>
+    <p id="para" style="display: none;">Hi my name is Talha.
+        I am currently studying in Class 1st Year and learning Frontend Development at Saylani.
+        Right now, I am focusing on JavaScript and building my skills step by step to become a professional web
+        developer in the future.</p>
+
+    <button id="para_button" style="padding: 10px 20px;" onclick="showPara()">Show para</button>
+    <br>  
+    <!-- ---------------------------------------------------->
+    <div id="myskills_div">
+         <h1>skills</h1>
+                <ul id="my_skills" style="display: none;">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>phyton</li>
+                    <li>c++</li>
+                </ul>
+            </div>
+              <div class="btn_skills"> 
+                <button onClick="showSkills()" id="showSkills_btn" style="margin: 10px; padding: 12px 20px; background-color: #588157; color: white; border-radius: 10px; border: 2px solid #344e41;">Show Skills</button>
+             
+            
+            </div>
+    </div>
+
+       <h2 style="margin-bottom: 0;">Contact Me</h2>
+
+    <!--- ------------------------------------------------ -->
+    
+     <button onClick="showForm()" type="submit" id="form_button"
+        style="margin: 10px; padding: 12px 20px; background-color: #588157; color: white; border-radius: 10px; border: 2px solid #344e41;">Show
+        Form</button>
+     <form id="form" style="display: none;">
+        Name:
+        <input id="name" type="text" style="margin-top: 25px; " >
+
+        Email:
+        <input id="email" type="email"style="margin-top: 25px;" >
+        <br>
+        Message:
+        <input id="msg" type="text" style="margin-top: 25px;"  >
+        <br>
+        <input onClick="checkForm()" id="submit_btn" type="button" value="Submit"  style="margin: 10px; padding: 12px 20px; background-color: #588157; color: white; border-radius: 10px; border: 2px solid #344e41;" >
+    </form>
+
+      
+       
+
+
+
+    <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
